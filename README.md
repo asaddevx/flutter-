@@ -29,11 +29,11 @@ My Flutter engineering focus is on building **High-Fidelity Accountability Syste
 
 **Key Tech:** Flutter, Riverpod, just_audio, flutter_animate, SharedPreferences
 
-**📱 Live on Google Play:
+**📱 Live on Google Play
 
 ---
 
-### ✂️ [DarziVault](https://github.com/asaddevx/flutter-/tree/main/DarziVault) | Tailoring Management OS
+### ✂️ [DarziVault](https://github.com/asaddevx/flutter-/tree/main/DarziVault) | Tailoring Management OS:
 
 **The Problem:** Tailoring shops struggle with managing client measurements, order tracking, and bilingual communication (Urdu/English). Paper records get lost, measurements are inconsistent, and customers receive no updates.
 
